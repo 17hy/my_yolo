@@ -1,6 +1,6 @@
+"python -m myyolo.tests.test_conv 将其作为一个模块运行"
 import torch
-
-from myyolo.nn.modules import Conv
+from ..nn.modules import Conv
 
 
 # --------------------------------------------------
